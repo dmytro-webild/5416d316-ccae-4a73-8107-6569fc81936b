@@ -23,9 +23,9 @@ export default function LandingPage() {
         contentWidth="smallMedium"
         sizing="mediumLargeSizeLargeTitles"
         background="noise"
-        cardStyle="glass-depth"
-        primaryButtonStyle="diagonal-gradient"
-        secondaryButtonStyle="glass"
+        cardStyle="inset"
+        primaryButtonStyle="primary-glow"
+        secondaryButtonStyle="layered"
         headingFontWeight="extrabold"
     >
       <ReactLenis root>
@@ -43,44 +43,45 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroSplitKpi
-      background={{ variant: "downward-rays-animated-grid" }}
-      title="Damietta Port Center: Navigating the Future of Maritime Logistics"
-      description="Harnessing deep marine intelligence and precision logistics to bridge global supply chains with industry-leading efficiency."
+      background={{ variant: "glowing-orb" }}
+      title="Damietta Port Center: Future-Ready Maritime Logistics"
+      description="Streamlining global supply chains with advanced automation, cold storage, and 24/7 intelligent logistics support."
       kpis={[
-        { value: "24/7", label: "Marine Operations" },
-        { value: "99%", label: "Shipping Accuracy" },
-        { value: "Global", label: "Maritime Reach" },
+        { value: "24/7", label: "Operational Uptime" },
+        { value: "99%", label: "Handling Precision" },
+        { value: "Global", label: "Shipping Network" },
       ]}
       enableKpiAnimation={true}
-      buttons={[{ text: "Contact Port Support", href: "#contact" }]
-      }
+      buttons={[{ text: "Contact Support", href: "#contact" }]}
       imageSrc="http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662922.jpg"
-      imageAlt="Maritime shipping and digital logistics hub"
+      imageAlt="Damietta Port digital operations"
       mediaAnimation="slide-up"
       avatars={[
-        { src: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662994.jpg", alt: "Maritime expert" },
-        { src: "http://img.b2bpic.net/free-photo/woman-army-officer-coordinating-special-operations-mission-command-post_482257-89859.jpg", alt: "Port commander" },
-        { src: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662951.jpg", alt: "Infra advisor" },
+        { src: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662994.jpg", alt: "Maritime logistics expert" },
+        { src: "http://img.b2bpic.net/free-photo/woman-army-officer-coordinating-special-operations-mission-command-post_482257-89859.jpg", alt: "Operations command specialist" },
+        { src: "http://img.b2bpic.net/free-photo/close-up-scientist-analysing-health-informations-tablet-while-specialist-sport-supervises-exercise-sportsman-monitoring-his-physical-endurance-examining-medical-scan-notepad-laboratory_482257-13199.jpg", alt: "Data analysis lead" },
+        { src: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662951.jpg", alt: "Port infrastructure consultant" },
+        { src: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg", alt: "Logistics manager" },
       ]}
-      avatarText="Trusted by 500+ global shipping partners"
+      avatarText="Trusted by 500+ global partners"
       marqueeItems={[
-        { type: "text", text: "Deep-Sea Logistics" },
-        { type: "text", text: "Automated Terminal" },
-        { type: "text", text: "Cold Storage Chains" },
-        { type: "text", text: "Suez Gate Connectivity" },
-        { type: "text", text: "Marine Efficiency" },
+        { type: "text", text: "Automated Handling" },
+        { type: "text", text: "Cold Storage Expert" },
+        { type: "text", text: "Real-time Connectivity" },
+        { type: "text", text: "Suez Canal Proximity" },
+        { type: "text", text: "24/7 Operations" },
       ]}
     />
   </div>
 
   <div id="about" data-section="about">
       <AboutMetric
-      useInvertedBackground={true}
-      title="Maritime Strategic Command"
+      useInvertedBackground={false}
+      title="Our Strategic Advantage"
       metrics={[
-        { icon: Star, label: "Suez Gate Connectivity", value: "Primary" },
-        { icon: Server, label: "Autonomous Cargo Tracking", value: "Advanced" },
-        { icon: Star, label: "Cold Chain Preservation", value: "Maxified" },
+        { icon: Star, label: "Proximity to Suez Canal", value: "Strategic" },
+        { icon: Server, label: "AI-Driven Handling", value: "Advanced" },
+        { icon: Star, label: "Cold Storage Capacity", value: "Massive" },
       ]}
       metricsAnimation="slide-up"
     />
@@ -92,38 +93,42 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       features={[
-        { id: "f1", title: "Automated Container Flow", tags: ["Marine-IoT", "Precision"], imageSrc: "http://img.b2bpic.net/free-photo/close-up-server-room-employee-analyzing-equipment-metrics-device-screen_482257-127123.jpg" },
-        { id: "f2", title: "Global Route Optimization", tags: ["Maritime-Planning", "Efficiency"], imageSrc: "http://img.b2bpic.net/free-photo/technological-futuristic-holograms-logistics-means-transport_23-2151663060.jpg" },
-        { id: "f3", title: "Port Infrastructure Security", tags: ["Safety", "Monitoring"], imageSrc: "http://img.b2bpic.net/free-photo/female-engineer-control-panel-industrial-setting_23-2152006112.jpg" },
+        { id: "f1", title: "Smart Container Tracking", tags: ["AI", "Real-time"], imageSrc: "http://img.b2bpic.net/free-photo/close-up-server-room-employee-analyzing-equipment-metrics-device-screen_482257-127123.jpg" },
+        { id: "f2", title: "Global Route Optimization", tags: ["Planning", "Efficiency"], imageSrc: "http://img.b2bpic.net/free-photo/technological-futuristic-holograms-logistics-means-transport_23-2151663060.jpg" },
+        { id: "f3", title: "Industrial Machinery Maintenance", tags: ["Safety", "Reliability"], imageSrc: "http://img.b2bpic.net/free-photo/female-engineer-control-panel-industrial-setting_23-2152006112.jpg" },
       ]}
-      title="Deep Marine Logistical Edge"
-      description="We integrate advanced marine systems with physical infrastructure to secure the world's most critical supply lines."
+      title="Core Logistics Capabilities"
+      description="Leveraging world-class infrastructure and AI to optimize every link in your maritime supply chain."
     />
   </div>
 
   <div id="metrics" data-section="metrics">
       <MetricCardSeven
       textboxLayout="default"
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       animationType="slide-up"
       metrics={[
-        { id: "m1", value: "150+", title: "Shipping Lines Integrated", items: ["Eastward", "Westward", "Global"] },
-        { id: "m2", value: "2M+", title: "TEU Processed Monthly", items: ["Volume Efficiency", "High-Speed Handling"] },
-        { id: "m3", value: "99.9%", title: "Maritime Reliability", items: ["Partner Feedback", "Network Stability"] },
+        { id: "m1", value: "150+", title: "Global Shipping Lines", items: ["Asia", "Europe", "Africa"] },
+        { id: "m2", value: "2M+", title: "Containers Processed", items: ["Annual volume", "High efficiency"] },
+        { id: "m3", value: "99.9%", title: "Service Satisfaction", items: ["Client feedback", "Reliability"] },
       ]}
-      title="Navigating Global Success"
-      description="Data-driven benchmarks serving the world's leading maritime fleets."
+      title="Operational Success Metrics"
+      description="Data-driven results for maritime partners worldwide."
     />
   </div>
 
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardFifteen
-      useInvertedBackground={true}
-      testimonial="The marine logistics automation at Damietta Port is unmatched. Our shipments are tracked with pinpoint precision through every global channel."
+      useInvertedBackground={false}
+      testimonial="Damietta Port Center revolutionized our shipping efficiency. The automated tracking is second to none."
       rating={5}
-      author="Captain James Thorne, Global Fleet Manager"
+      author="Marcus Thorne, Global Logistics Lead"
       avatars={[
-        { src: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12795.jpg", alt: "Expert" },
+        { src: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12795.jpg", alt: "Client A" },
+        { src: "http://img.b2bpic.net/free-photo/confident-businesswoman-holding-pen_1098-2049.jpg", alt: "Client B" },
+        { src: "http://img.b2bpic.net/free-photo/portrait-smiley-modern-male_23-2148514900.jpg", alt: "Client C" },
+        { src: "http://img.b2bpic.net/free-photo/co-workers-smiling-after-hard-workday_1098-517.jpg", alt: "Client D" },
+        { src: "http://img.b2bpic.net/free-photo/attractive-young-male-photographer-walking-along-harbour-making-photos-cool-yachts-people-looking-through-camera-focused-great-shot-having-flair-photojournalism_176420-5104.jpg", alt: "Client E" },
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -135,44 +140,44 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={["Maersk", "MSC", "COSCO", "Hapag-Lloyd", "Evergreen", "CMA CGM", "ONE"]}
-      title="Trusted Maritime Partners"
-      description="Anchoring global trade through collaborative, high-efficiency maritime logistics solutions."
+      title="Trusted by Industry Giants"
+      description="We are proud partners with leading international maritime and freight organizations."
     />
   </div>
 
   <div id="faq" data-section="faq">
       <FaqSplitText
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       faqs={[
-        { id: "q1", title: "What cold storage capacity is available?", content: "Our climate-controlled marine storage facilities offer flexible zones tailored to perishable freight and high-value equipment." },
-        { id: "q2", title: "How do we coordinate arrivals?", content: "Our dedicated maritime scheduling portal manages dock availability and container transit times with real-time accuracy." },
-        { id: "q3", title: "Are support lines open for emergencies?", content: "Our command centre is manned 24/7 by logistics professionals ready to troubleshoot any maritime shipping challenge." },
+        { id: "q1", title: "What are your storage capabilities?", content: "DPC provides comprehensive climate-controlled and cold storage solutions for diverse freight types." },
+        { id: "q2", title: "How do I track my shipment?", content: "You can use our secure portal for real-time tracking of containers arriving or departing from Damietta Port." },
+        { id: "q3", title: "Are support services available 24/7?", content: "Yes, our automated assistant is available anytime, while our human operations team works 24/7." },
       ]}
-      sideTitle="Maritime Support Inquiries"
-      sideDescription="Answers regarding our port facility operations and deep-marine connectivity."
+      sideTitle="Common Inquiries"
+      sideDescription="Find answers to frequently asked questions about DPC services and logistics support."
       faqsAnimation="blur-reveal"
     />
   </div>
 
   <div id="contact" data-section="contact">
       <ContactCenter
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       background={{ variant: "gradient-bars" }}
-      tag="Schedule Consultation"
-      title="Secure your maritime advantage"
-      description="Join the network of world-class fleet operators leveraging Damietta's strategic location."
+      tag="Inquire Today"
+      title="Ready to streamline your logistics?"
+      description="Contact our team for a custom shipping quote or to learn more about our strategic location advantages."
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterBaseReveal
-      logoText="DPC Marine"
+      logoText="DPC Maritime Hub"
       columns={[
-        { title: "Operations", items: [{ label: "Container Tracking", href: "#" }, { label: "Cold Storage", href: "#" }] },
-        { title: "Maritime", items: [{ label: "Fleet Services", href: "#" }, { label: "Dock Availability", href: "#" }] },
-        { title: "Corporate", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Trade", href: "#" }] },
+        { title: "Services", items: [{ label: "Container Handling", href: "#" }, { label: "Cold Storage", href: "#" }] },
+        { title: "Company", items: [{ label: "About DPC", href: "#" }, { label: "Career", href: "#" }] },
+        { title: "Legal", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
       ]}
-      copyrightText="© 2024 Damietta Port Center. Marine Logistics Authority."
+      copyrightText="© 2024 Damietta Port Center. All rights reserved."
     />
   </div>
       </ReactLenis>
