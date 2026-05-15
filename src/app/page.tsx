@@ -3,16 +3,16 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import AboutMetric from '@/components/sections/about/AboutMetric';
-import ContactCenter from '@/components/sections/contact/ContactCenter';
-import FaqSplitText from '@/components/sections/faq/FaqSplitText';
+import ContactSplit from '@/components/sections/contact/ContactSplit';
+import FaqBase from '@/components/sections/faq/FaqBase';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
-import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
+import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
-import { Star, Server } from "lucide-react";
+import { Star, Server, Anchor, Ship } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -146,38 +146,38 @@ export default function LandingPage() {
   </div>
 
   <div id="faq" data-section="faq">
-      <FaqSplitText
-      useInvertedBackground={false}
+      <FaqBase
+      title="Common Inquiries"
+      description="Find answers to frequently asked questions about DPC services and logistics support."
       faqs={[
         { id: "q1", title: "What are your storage capabilities?", content: "DPC provides comprehensive climate-controlled and cold storage solutions for diverse freight types." },
         { id: "q2", title: "How do I track my shipment?", content: "You can use our secure portal for real-time tracking of containers arriving or departing from Damietta Port." },
         { id: "q3", title: "Are support services available 24/7?", content: "Yes, our automated assistant is available anytime, while our human operations team works 24/7." },
       ]}
-      sideTitle="Common Inquiries"
-      sideDescription="Find answers to frequently asked questions about DPC services and logistics support."
       faqsAnimation="blur-reveal"
+      textboxLayout="split"
     />
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactCenter
-      useInvertedBackground={false}
-      background={{ variant: "gradient-bars" }}
+      <ContactSplit
       tag="Inquire Today"
       title="Ready to streamline your logistics?"
       description="Contact our team for a custom shipping quote or to learn more about our strategic location advantages."
+      background={{ variant: "gradient-bars" }}
+      imageSrc="http://img.b2bpic.net/free-photo/modern-logistics-port-terminal-sunset_23-2148496155.jpg"
     />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterBaseReveal
+      <FooterMedia
       logoText="DPC Maritime Hub"
       columns={[
         { title: "Services", items: [{ label: "Container Handling", href: "#" }, { label: "Cold Storage", href: "#" }] },
         { title: "Company", items: [{ label: "About DPC", href: "#" }, { label: "Career", href: "#" }] },
         { title: "Legal", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
       ]}
-      copyrightText="© 2024 Damietta Port Center. All rights reserved."
+      imageSrc="http://img.b2bpic.net/free-photo/container-ship-docked-port-at-sunset_23-2148496160.jpg"
     />
   </div>
       </ReactLenis>
