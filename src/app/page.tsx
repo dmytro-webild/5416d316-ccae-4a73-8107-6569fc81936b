@@ -12,7 +12,7 @@ import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
-import { Star, Server, Anchor, Ship } from "lucide-react";
+import { Star, Server } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -56,21 +56,6 @@ export default function LandingPage() {
       imageSrc="http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662922.jpg"
       imageAlt="Damietta Port digital operations"
       mediaAnimation="slide-up"
-      avatars={[
-        { src: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662994.jpg", alt: "Maritime logistics expert" },
-        { src: "http://img.b2bpic.net/free-photo/woman-army-officer-coordinating-special-operations-mission-command-post_482257-89859.jpg", alt: "Operations command specialist" },
-        { src: "http://img.b2bpic.net/free-photo/close-up-scientist-analysing-health-informations-tablet-while-specialist-sport-supervises-exercise-sportsman-monitoring-his-physical-endurance-examining-medical-scan-notepad-laboratory_482257-13199.jpg", alt: "Data analysis lead" },
-        { src: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662951.jpg", alt: "Port infrastructure consultant" },
-        { src: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg", alt: "Logistics manager" },
-      ]}
-      avatarText="Trusted by 500+ global partners"
-      marqueeItems={[
-        { type: "text", text: "Automated Handling" },
-        { type: "text", text: "Cold Storage Expert" },
-        { type: "text", text: "Real-time Connectivity" },
-        { type: "text", text: "Suez Canal Proximity" },
-        { type: "text", text: "24/7 Operations" },
-      ]}
     />
   </div>
 
@@ -126,9 +111,6 @@ export default function LandingPage() {
       avatars={[
         { src: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12795.jpg", alt: "Client A" },
         { src: "http://img.b2bpic.net/free-photo/confident-businesswoman-holding-pen_1098-2049.jpg", alt: "Client B" },
-        { src: "http://img.b2bpic.net/free-photo/portrait-smiley-modern-male_23-2148514900.jpg", alt: "Client C" },
-        { src: "http://img.b2bpic.net/free-photo/co-workers-smiling-after-hard-workday_1098-517.jpg", alt: "Client D" },
-        { src: "http://img.b2bpic.net/free-photo/attractive-young-male-photographer-walking-along-harbour-making-photos-cool-yachts-people-looking-through-camera-focused-great-shot-having-flair-photojournalism_176420-5104.jpg", alt: "Client E" },
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -152,10 +134,10 @@ export default function LandingPage() {
       faqs={[
         { id: "q1", title: "What are your storage capabilities?", content: "DPC provides comprehensive climate-controlled and cold storage solutions for diverse freight types." },
         { id: "q2", title: "How do I track my shipment?", content: "You can use our secure portal for real-time tracking of containers arriving or departing from Damietta Port." },
-        { id: "q3", title: "Are support services available 24/7?", content: "Yes, our automated assistant is available anytime, while our human operations team works 24/7." },
       ]}
       faqsAnimation="blur-reveal"
       textboxLayout="split"
+      useInvertedBackground={false}
     />
   </div>
 
@@ -165,6 +147,7 @@ export default function LandingPage() {
       title="Ready to streamline your logistics?"
       description="Contact our team for a custom shipping quote or to learn more about our strategic location advantages."
       background={{ variant: "gradient-bars" }}
+      useInvertedBackground={false}
       imageSrc="http://img.b2bpic.net/free-photo/modern-logistics-port-terminal-sunset_23-2148496155.jpg"
     />
   </div>
@@ -175,7 +158,6 @@ export default function LandingPage() {
       columns={[
         { title: "Services", items: [{ label: "Container Handling", href: "#" }, { label: "Cold Storage", href: "#" }] },
         { title: "Company", items: [{ label: "About DPC", href: "#" }, { label: "Career", href: "#" }] },
-        { title: "Legal", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/container-ship-docked-port-at-sunset_23-2148496160.jpg"
     />
